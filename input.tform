@@ -1,0 +1,3 @@
+foreground-color = hex
+window-title = string
+background-opacity = range 0..1
